@@ -171,6 +171,12 @@ If the `<langid>.lbx` is already included in `biblatex`, adding a
 of this package. Otherwise, please consider [a contribution to the `biblatex`
 package](https://github.com/plk/biblatex/#translation) first.
 
+Variants of languages, such as `american` or `austrian`, inherit the strings
+of their base language from `biblatex`, which maps it to `english-iso.lbx` or
+`german-iso.lbx`. Their files, such as [american-iso.lbx](american-iso.lbx),
+only inherit the extras and strings of the variant, so that `biblatex` finds a
+`<langid>-iso.lbx` file and doesn't warn that it is missing.
+
 If you also aim to add new localization strings, you have to define them via
 `\NewBibliographyString` command at the beginning of the [iso.bbx](iso.bbx)
 file.
