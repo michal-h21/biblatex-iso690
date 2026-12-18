@@ -305,9 +305,9 @@
 \DeclareFieldFormat{supervisor}{%
   \mainlangbibstring{bysupervisor}\addspace#1}
 
-% \mkbibacro typesets acronyms in small caps by default,
-% if you want to pass the value as is (uppercase)
-% use the bibacrosc=false package option
+% \mkbibacro typesets acronyms in uppercase by default,
+% if you want to print the value as small caps
+% use the bibacrosc=true package option
 % Applies to DOI, ISBN, ISSN, ISAN, ISMN, ISRN, ISWC
 \renewcommand*{\mkbibacro}[1]{%
   \iftoggle{bbx:bibacrosc}
@@ -375,7 +375,7 @@
 \DeclareFieldFormat{din}{\mkbibacro{DIN}\addspace#1}
 
 % Format for doi identifier
-\xpatchfieldformat{doi}{\mkbibacro{DOI}\addcolon\space}{\mkbibacro{doi}\addcolon}{}{}
+\xpatchfieldformat{doi}{\mkbibacro{DOI}\addcolon\space}{\mkbibacro{DOI}\addcolon}{}{}
 
 % Format for eprint identifiers
 \xpatchfieldformat{eprint}{\addcolon\space}{\addcomma\space}%
